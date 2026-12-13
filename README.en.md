@@ -2,7 +2,7 @@
 
 [Download Glass](https://github.com/Agent75280/WiFi-Nearby/releases/download/v9.0/WifiCheck-Glass-9.0.apk) · [Download Green](https://github.com/Agent75280/WiFi-Nearby/releases/download/v9.0/WifiCheck-Green-9.0.apk) · [Release notes](https://github.com/Agent75280/WiFi-Nearby/releases/tag/v9.0)
 
-Version 9.0 is a prerelease. The APKs use a test signing key and have not yet been tested on a physical device.
+**Version 9.0 was tested and confirmed working on an Android phone.** No root is required. Both APKs in this prerelease are signed with a test key.
 
 [Русский](README.md) · Android 9+ · Java · English and Russian
 
