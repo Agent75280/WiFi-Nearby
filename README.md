@@ -1,8 +1,8 @@
 # Wi-Fi Nearby · Wi-Fi рядом
 
-[Скачать Glass](https://github.com/Agent75280/WiFi-Nearby/releases/download/v9.0/WifiCheck-Glass-9.0.apk) · [Скачать Green](https://github.com/Agent75280/WiFi-Nearby/releases/download/v9.0/WifiCheck-Green-9.0.apk) · [Описание выпуска](https://github.com/Agent75280/WiFi-Nearby/releases/tag/v9.0)
+[Скачать Glass](https://github.com/Agent75280/WiFi-Nearby/releases/download/v1.9/WifiCheck-Glass-1.9.apk) · [Скачать Green](https://github.com/Agent75280/WiFi-Nearby/releases/download/v1.9/WifiCheck-Green-1.9.apk) · [Описание выпуска](https://github.com/Agent75280/WiFi-Nearby/releases/tag/v1.9)
 
-**Версия 9.0 проверена на смартфоне Android.** Приложение работает без root-прав. Это предварительный выпуск, оба APK подписаны тестовым ключом.
+**Версия 1.9 · Работа приложения проверена на смартфоне Android.** Приложение работает без root-прав. Это предварительный выпуск, оба APK подписаны тестовым ключом.
 
 Android 9+ · Java · Русский / English
 
@@ -16,6 +16,10 @@ Android 9+ · Java · Русский / English
 | Green | Зелёная тема с падающими символами | ru.local.wificheck.green |
 
 Обе версии устанавливаются рядом. У каждой свой план квартиры и свои настройки.
+
+## Нумерация версий
+
+Публичная версия растёт с шагом 0.1 — 1.9 → 2.0 → 2.1 → 2.2. У обеих сборок один номер. Внутренний versionCode Android всегда увеличивается.
 
 ## С чего начать
 

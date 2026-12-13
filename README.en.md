@@ -1,12 +1,16 @@
 # Wi-Fi Nearby
 
-[Download Glass](https://github.com/Agent75280/WiFi-Nearby/releases/download/v9.0/WifiCheck-Glass-9.0.apk) · [Download Green](https://github.com/Agent75280/WiFi-Nearby/releases/download/v9.0/WifiCheck-Green-9.0.apk) · [Release notes](https://github.com/Agent75280/WiFi-Nearby/releases/tag/v9.0)
+[Download Glass](https://github.com/Agent75280/WiFi-Nearby/releases/download/v1.9/WifiCheck-Glass-1.9.apk) · [Download Green](https://github.com/Agent75280/WiFi-Nearby/releases/download/v1.9/WifiCheck-Green-1.9.apk) · [Release notes](https://github.com/Agent75280/WiFi-Nearby/releases/tag/v1.9)
 
-**Version 9.0 was tested and confirmed working on an Android phone.** No root is required. Both APKs in this prerelease are signed with a test key.
+**Version 1.9 · The app has been tested on an Android phone.** No root is required. Both APKs in this prerelease are signed with a test key.
 
 [Русский](README.md) · Android 9+ · Java · English and Russian
 
 Compare signal strength room by room and check whether delays start on your home network or farther away. Glass and Green are separate Android Studio projects with different package IDs. Each stores its own map and preferences.
+
+## Versioning
+
+Both editions follow the same 0.1 release increment (1.9 → 2.0 → 2.1 → 2.2). Android versionCode always increases.
 
 ## Quick start
 

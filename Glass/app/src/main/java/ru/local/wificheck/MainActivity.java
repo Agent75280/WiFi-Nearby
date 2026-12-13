@@ -201,7 +201,7 @@ public class MainActivity extends Activity {
         add(touch,feedback,4);
         label(touch,L.text("Проведите по панели, чтобы сменить вкладку. Нажмите на активную вкладку, чтобы вернуться наверх.","Swipe across the bar to switch tabs. Tap the active tab to return to the top."),14,MUTED,6);
         LinearLayout about=block(5,L.text("О приложении","About"));
-        label(about,(Atmosphere.GREEN?"Green":"Glass")+"  ·  9.0",17,ACCENT,6);
+        label(about,(Atmosphere.GREEN?"Green":"Glass")+"  ·  1.9",17,ACCENT,6);
         label(about,L.text("Карта хранится на телефоне. Проверка пинга обращается к 1.1.1.1, а тесты скорости и отклика — к speed.cloudflare.com.","Your map stays on this phone. Ping uses 1.1.1.1. Speed and response tests use speed.cloudflare.com."),14,MUTED,8);
     }
     private boolean reopenSettings;
