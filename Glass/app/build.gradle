@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.local.wificheck'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ru.local.wificheck'
+        minSdk 28
+        targetSdk 35
+        versionCode 10
+        versionName '9.0'
+    }
+}
+
+
+
